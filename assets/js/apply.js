@@ -41,7 +41,7 @@
       'Standard Application ($30) – November 1 to November 30.',
       'Late Application ($40) – December 1 to December 16.'
     ],
-    deadline_close: 'Applications closed December 16, 11:59 PM ET.',
+    deadline_close: 'Applications closed December 16 at noon ET.',
 
     /* Read by someone who has already applied, so it is in the second person.
        Editing stops when applications close, which is the same December 16 as
