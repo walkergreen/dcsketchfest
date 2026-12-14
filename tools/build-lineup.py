@@ -106,7 +106,7 @@ PAGE = """<!DOCTYPE html>
 {years}
       </nav>
 
-      <p class="archive-note">DC Sketchfest returns March 31&ndash;April 3, 2027 &mdash; four nights of sketch comedy at MILKCRATE and Sitar Arts Center. <a href="/apply/">Applications are open</a> through December 13.</p>
+      <p class="archive-note">DC Sketchfest returns March 31&ndash;April 3, 2027 &mdash; four nights of sketch comedy at MILKCRATE and Sitar Arts Center. Applications closed December 16, and everyone who applied hears back in mid-January 2027.</p>
     </div>
   </div>
 </section>
