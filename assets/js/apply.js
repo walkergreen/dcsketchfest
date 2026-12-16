@@ -39,16 +39,16 @@
     deadlines: [
       'Early Application ($25) – October 20 to October 31.',
       'Standard Application ($30) – November 1 to November 30.',
-      'Late Application ($40) – December 1 to December 13.'
+      'Late Application ($40) – December 1 to December 16.'
     ],
-    deadline_close: 'Applications close December 13, 11:59 PM ET.',
+    deadline_close: 'Applications closed December 16 at noon ET.',
 
     /* Read by someone who has already applied, so it is in the second person.
-       Editing stops when applications close, which is the same December 13 as
+       Editing stops when applications close, which is the same December 16 as
        the line above — the Worker is what enforces it, these two only explain
        it, so all three move together. */
-    edit_window: 'You can change your answers until applications close on December 13.',
-    edit_closed: 'December 13 has passed, so a change may no longer be saved.',
+    edit_window: 'You can change your answers until applications close on December 16.',
+    edit_closed: 'December 16 has passed, so a change may no longer be saved.',
 
     notification: 'All applicants will be contacted mid-January 2027.',
 
